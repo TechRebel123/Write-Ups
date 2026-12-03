@@ -23,6 +23,8 @@ The room provides a screenshot of a Discord chat between two users, "Ponzi" and 
 
 So the screenshot gives two pieces of information: a **hint about a tool** and an **email address** to look up.
 
+<img width="1175" height="781" alt="conversation" src="https://github.com/user-attachments/assets/5b7f071d-6720-4f91-9218-94825e9b4630" />
+
 ### 2. Identifying the tool
 
 I searched Google for "free tools to upload social media profiles and avatars". The result that matched the hint (starts with a G, lets you upload a profile and link other accounts) was **Gravatar**.
